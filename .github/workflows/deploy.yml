@@ -66,6 +66,7 @@ jobs:
             .env.*
             uploads/**
             docs/**
+            marketing/**
             tools/**
             README.md
             **/.DS_Store
